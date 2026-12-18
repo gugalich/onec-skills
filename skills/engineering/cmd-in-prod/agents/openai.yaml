@@ -1,0 +1,3 @@
+interface:
+  display_name: "Код для консоли 1С"
+  short_description: "Подготовить и проверить код для рабочей базы 1С"

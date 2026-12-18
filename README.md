@@ -22,6 +22,7 @@
 
 ### Могут вызываться агентом
 
+- [cmd-in-prod](./skills/engineering/cmd-in-prod/SKILL.md) готовит код для консоли 1С и проверяет его анализатором BSL и через `ит_Тесты` на dev.
 - [prototype](./skills/engineering/prototype/SKILL.md) проверяет проектное решение на небольшом прототипе.
 - [diagnosing-bugs](./skills/engineering/diagnosing-bugs/SKILL.md) помогает воспроизвести ошибку, найти причину и проверить исправление.
 - [research](./skills/engineering/research/SKILL.md) исследует вопрос по первоисточникам и сохраняет выводы со ссылками.
