@@ -1,6 +1,6 @@
 ---
 name: to-questionnaire
-description: Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+description: "Превращает открытые вопросы по решению в анкету для человека, у которого есть нужные сведения."
 disable-model-invocation: true
 ---
 

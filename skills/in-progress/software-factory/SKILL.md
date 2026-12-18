@@ -1,6 +1,6 @@
 ---
 name: software-factory
-description: "Shared language for designing a software factory: the tasks it runs and the services it plugs into."
+description: "Общий словарь для проектирования системы автоматизированной разработки ПО. Описывает задачи, которые она выполняет, и сервисы, которыми пользуется."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: implement-spec
-description: "Implement the result of /to-spec and /to-tickets in code."
+description: "Реализует в коде результат работы `/to-spec` и `/to-tickets`."
 disable-model-invocation: true
 ---
 

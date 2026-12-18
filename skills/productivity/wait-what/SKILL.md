@@ -1,6 +1,6 @@
 ---
 name: wait-what
-description: "Stop. That last message did not land: re-pitch it."
+description: "Переформулируй последнее непонятное сообщение простыми словами и добавь недостающий контекст."
 disable-model-invocation: true
 ---
 

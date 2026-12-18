@@ -1,6 +1,6 @@
 ---
 name: implement
-description: "Implement a piece of work based on a spec or set of tickets."
+description: "Реализует часть работы по спецификации или набору задач."
 disable-model-invocation: true
 ---
 

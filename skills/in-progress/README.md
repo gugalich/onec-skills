@@ -1,13 +1,13 @@
-# In Progress
+# Экспериментальные скилы
 
-Experimental skills. They may change as their workflows evolve.
+Сценарии этих скилов ещё меняются.
 
-- **[loop-me](./loop-me/SKILL.md)**: Grill yourself into implementable workflow specs over multiple sessions, using the current directory as a stateful workspace. User-invoked.
-- **[writing-beats](./writing-beats/SKILL.md)**: Shape an article as a journey of beats, choose-your-own-adventure style. Pick a starting beat, write only that beat, then pivot to the next, until the article reaches a natural end.
-- **[writing-fragments](./writing-fragments/SKILL.md)**: Grilling session that mines you for fragments (heterogeneous nuggets of writing) and appends them to a single document as raw material for a future article.
-- **[writing-shape](./writing-shape/SKILL.md)**: Take a markdown file of raw material and shape it into an article paragraph by paragraph, arguing format choices at each step.
-- **[claude-handoff](./claude-handoff/SKILL.md)**: Hand the current conversation off to a fresh background agent that picks up the work immediately, seeded with a handoff summary via `claude --bg`. User-invoked.
-- **[setup-ts-deep-modules](./setup-ts-deep-modules/SKILL.md)**: Wire dependency-cruiser into a TypeScript repo so each package is a deep module: implementation hidden in subfolders, reachable only through its entry-point files, tests exercising it through those. User-invoked.
-- **[software-factory](./software-factory/SKILL.md)**: Shared language for designing a software factory: the tasks it runs and the services it plugs into. Call it alongside a grilling session. User-invoked.
-- **[ea](./ea/SKILL.md)**: Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context. User-invoked.
-- **[perfect-docs](./perfect-docs/SKILL.md)**: The target state for a library's docs site: quick starts, Learn, Guides and Reference, one home per fact, concepts in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links and redirects.
+- **[loop-me](./loop-me/SKILL.md)** уточняет спецификации рабочих процессов за несколько сессий и сохраняет прогресс в текущем каталоге. Запускается пользователем.
+- **[writing-beats](./writing-beats/SKILL.md)** собирает статью из готовых материалов по одному смысловому блоку. Пользователь выбирает начало и направление каждого следующего блока.
+- **[writing-fragments](./writing-fragments/SKILL.md)** в ходе интервью собирает разные фрагменты материала и дописывает их в один документ для будущей статьи.
+- **[writing-shape](./writing-shape/SKILL.md)** собирает статью из Markdown-файла с черновыми материалами и обсуждает форму каждого абзаца.
+- **[claude-handoff](./claude-handoff/SKILL.md)** передаёт краткое содержание текущего разговора новому фоновому агенту через `claude --bg`. Запускается пользователем.
+- **[setup-ts-deep-modules](./setup-ts-deep-modules/SKILL.md)** настраивает dependency-cruiser, чтобы к реализации пакетов TypeScript обращались через точки входа, а тесты проверяли пакеты через эти же точки. Запускается пользователем.
+- **[software-factory](./software-factory/SKILL.md)** даёт общий словарь для проектирования системы автоматизированной разработки ПО, её задач и интеграций с сервисами. Запускается пользователем во время уточняющего интервью.
+- **[ea](./ea/SKILL.md)** работает как личный помощник, принимает поручения и сам поддерживает контекст. Запускается пользователем.
+- **[perfect-docs](./perfect-docs/SKILL.md)** описывает устройство сайта документации библиотеки, включая быстрый старт, обучение, руководства, справочник, проверку примеров по исходникам и поддержку ссылок при переносе страниц.

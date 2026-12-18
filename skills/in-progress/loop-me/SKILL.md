@@ -1,6 +1,6 @@
 ---
 name: loop-me
-description: Grill me about specs for the workflows I want to build, within this workspace.
+description: "Задаёт подробные вопросы о рабочих процессах, которые вы хотите реализовать, и помогает составить их спецификации в текущем рабочем каталоге."
 disable-model-invocation: true
 argument-hint: "A workflow to design, or nothing to go find one"
 ---

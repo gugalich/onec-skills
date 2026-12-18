@@ -1,6 +1,6 @@
 ---
 name: grill-with-docs
-description: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
+description: "Подробное интервью для уточнения плана или проекта. По ходу разговора дополняет глоссарий и фиксирует архитектурные решения (ADR)."
 disable-model-invocation: true
 ---
 

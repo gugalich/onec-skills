@@ -1,6 +1,6 @@
 ---
 name: retro
-description: "Conduct a retrospective on a coding session."
+description: "Проводит ретроспективу сессии разработки."
 disable-model-invocation: true
 ---
 

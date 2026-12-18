@@ -1,6 +1,6 @@
 ---
 name: migrate-to-shoehorn
-description: Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.
+description: "Переводит тесты с утверждений типов `as` на @total-typescript/shoehorn. Используй, когда пользователь упоминает shoehorn, хочет убрать `as` из тестов или создать частично заполненные тестовые данные."
 ---
 
 # Migrate to Shoehorn

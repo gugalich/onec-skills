@@ -1,6 +1,6 @@
 ---
 name: writing-fragments
-description: "Writing, explore: mine raw fragments, no structure yet."
+description: "Собирает черновые фрагменты для будущего текста без предварительной структуры."
 disable-model-invocation: true
 ---
 

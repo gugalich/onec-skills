@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+description: "Разработка через тестирование. Используй, когда пользователь хочет начать доработку или исправление с теста, упоминает «red-green-refactor» или просит написать интеграционные тесты."
 ---
 
 # Test-Driven Development

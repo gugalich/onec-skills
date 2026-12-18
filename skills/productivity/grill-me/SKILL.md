@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: A relentless interview to sharpen a plan or design.
+description: "Подробное интервью, которое помогает уточнить план или проектное решение."
 disable-model-invocation: true
 ---
 

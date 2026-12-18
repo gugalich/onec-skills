@@ -1,7 +1,7 @@
-# Misc
+# Прочие скилы
 
-Skills for specialised tasks.
+Скилы для отдельных задач.
 
-- **[git-guardrails-claude-code](./git-guardrails-claude-code/SKILL.md)**: Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, etc.) before they execute.
-- **[migrate-to-shoehorn](./migrate-to-shoehorn/SKILL.md)**: Migrate test files from `as` type assertions to @total-typescript/shoehorn.
-- **[scaffold-exercises](./scaffold-exercises/SKILL.md)**: Create exercise directory structures with sections, problems, solutions, and explainers.
+- **[git-guardrails-claude-code](./git-guardrails-claude-code/SKILL.md)** настраивает хуки Claude Code для предварительной блокировки опасных команд Git, включая `push`, `reset --hard` и `clean`.
+- **[migrate-to-shoehorn](./migrate-to-shoehorn/SKILL.md)** переводит тестовые файлы с утверждений типов `as` на @total-typescript/shoehorn.
+- **[scaffold-exercises](./scaffold-exercises/SKILL.md)** создаёт структуру каталогов с разделами курса, заданиями, решениями и пояснениями.

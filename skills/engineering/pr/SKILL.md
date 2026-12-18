@@ -1,6 +1,6 @@
 ---
 name: pr
-description: "Use when writing a PR body."
+description: "Используй при написании описания запроса на слияние (PR или MR)."
 metadata:
   credits:
     skill: show-me

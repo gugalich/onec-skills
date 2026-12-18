@@ -1,5 +1,5 @@
 interface:
   display_name: "EA"
-  short_description: "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context"
+  short_description: "Поручать дела помощнику, который помнит контекст"
 policy:
   allow_implicit_invocation: false

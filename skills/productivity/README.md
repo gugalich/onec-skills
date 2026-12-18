@@ -1,20 +1,20 @@
-# Productivity
+# Организация работы
 
-General workflow tools, not code-specific.
+Скилы для обсуждения идей, передачи работы и обучения.
 
-## User-invoked
+## Запускаются пользователем
 
-Reachable only when you type them (Claude Code: `disable-model-invocation: true`; Codex: `policy.allow_implicit_invocation: false` in `agents/openai.yaml`).
+Запускаются по команде пользователя. В Claude Code это задаёт `disable-model-invocation: true`, а в Codex действует `policy.allow_implicit_invocation: false` в `agents/openai.yaml`.
 
-- **[grill-me](./grill-me/SKILL.md)**: Get relentlessly interviewed about a plan or design until every branch of the design tree is resolved.
-- **[handoff](./handoff/SKILL.md)**: Compact the current conversation into a handoff document so another agent can continue the work.
-- **[teach](./teach/SKILL.md)**: Teach the user a new skill or concept over multiple sessions, using the current directory as a stateful teaching workspace.
-- **[to-questionnaire](./to-questionnaire/SKILL.md)**: Turn a decision you can't answer alone into a Markdown questionnaire for the one person who can (filled in async, or together over a meeting).
-- **[wait-what](./wait-what/SKILL.md)**: Fire this the moment a message doesn't land. The agent re-pitches it with the context you're missing, in plain English, using your `GLOSSARY.md` vocabulary.
+- **[grill-me](./grill-me/SKILL.md)** задаёт последовательные вопросы о плане или проекте, пока по всем развилкам не будут приняты решения.
+- **[handoff](./handoff/SKILL.md)** сжимает текущий разговор в документ, по которому другой агент может продолжить работу.
+- **[teach](./teach/SKILL.md)** помогает освоить навык или понятие за несколько сессий, сохраняя материалы и прогресс в текущем рабочем каталоге.
+- **[to-questionnaire](./to-questionnaire/SKILL.md)** составляет анкету для человека, у которого есть сведения для принятия решения. Анкету можно заполнить самостоятельно или обсудить на встрече.
+- **[wait-what](./wait-what/SKILL.md)** переформулирует непонятное сообщение простыми словами, опираясь на термины из `GLOSSARY.md`.
 
-## Model-invoked
+## Могут вызываться агентом
 
-Model- or user-reachable (rich trigger phrasing so the model can reach for them).
+Пользователь может запустить их явно. Агент обращается к ним сам, когда запрос соответствует описанию.
 
-- **[grilling](./grilling/SKILL.md)**: Interview the user relentlessly about a plan, decision, or idea until every branch of the design tree is resolved.
-- **[writing-for-agents](./writing-for-agents/SKILL.md)**: Writing documents for agents: skills, AGENTS.md/CLAUDE.md, and any doc an agent reaches by a pointer.
+- **[grilling](./grilling/SKILL.md)** проверяет план, решение или идею последовательными раундами вопросов и сам уточняет доступные факты.
+- **[writing-for-agents](./writing-for-agents/SKILL.md)** помогает писать инструкции для агентов, включая скилы, `AGENTS.md`, `CLAUDE.md` и справочные материалы по ссылкам из них.

@@ -1,6 +1,6 @@
 ---
 name: to-tickets
-description: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).
+description: "Разбивает план, спецификацию или текущий разговор на задачи по сквозным частям функциональности (tracer bullets). Публикует задачи в настроенном трекере и указывает, что блокирует каждую задачу. В локальных файлах записывает зависимости текстом, а в трекере использует штатные связи блокировки."
 disable-model-invocation: true
 ---
 

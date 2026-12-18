@@ -1,6 +1,6 @@
 ---
 name: ask-matt
-description: Ask which skill or flow fits your situation. A router over the skills in this repo.
+description: "Помогает выбрать скил или последовательность скилов для вашей ситуации. Подсказывает, как связаны скилы этого репозитория."
 disable-model-invocation: true
 ---
 

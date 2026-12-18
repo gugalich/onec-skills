@@ -1,6 +1,6 @@
 ---
 name: ea
-description: "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context."
+description: "Личный помощник, которому можно передавать дела и поручения. Он запоминает то, что узнаёт, и сам поддерживает нужный контекст."
 disable-model-invocation: true
 ---
 

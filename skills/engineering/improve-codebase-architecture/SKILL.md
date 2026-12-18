@@ -1,6 +1,6 @@
 ---
 name: improve-codebase-architecture
-description: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
+description: "Ищет в кодовой базе модули, которые можно сделать глубже, показывает варианты в наглядном HTML-отчёте и подробно обсуждает с вами выбранный вариант."
 disable-model-invocation: true
 ---
 

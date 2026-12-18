@@ -1,6 +1,6 @@
 ---
 name: writing-shape
-description: "Writing, exploit: shape raw material into an article, paragraph by paragraph."
+description: "Собирает статью из готового материала, прорабатывая её по абзацам."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: triage
-description: Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.
+description: "Разбирает задачи и внешние запросы на слияние по правилам смены статусов. Определяет категорию, проверяет факты, при необходимости задаёт вопросы и готовит постановку для агента."
 disable-model-invocation: true
 ---
 

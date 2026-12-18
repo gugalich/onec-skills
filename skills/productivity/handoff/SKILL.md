@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: Compact the current conversation into a handoff document for another agent to pick up.
+description: "Сжимает текущий разговор в документ для передачи работы другому агенту."
 argument-hint: "What will the next session be used for?"
 disable-model-invocation: true
 ---

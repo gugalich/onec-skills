@@ -1,6 +1,6 @@
 ---
 name: writing-beats
-description: Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
+description: "Собирает готовые материалы в последовательность смысловых блоков статьи. Объясняет каждое новое понятие до того, как оно понадобится в дальнейших блоках."
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: perfect-docs
-description: "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code."
+description: "Описывает, каким должен быть сайт документации библиотеки. Включает быстрый старт, обучение, руководства и справочник. У каждого факта есть одно основное место, понятия вводятся в порядке зависимостей, примеры проверяются по исходникам, справочник охватывает все экспорты, перекрёстные ссылки работают, а перенесённые адреса перенаправляются. Используй при написании, переработке или аудите сайта документации, выборе места для материала и добавлении проверок на соответствие коду."
 ---
 
 # Perfect Docs
