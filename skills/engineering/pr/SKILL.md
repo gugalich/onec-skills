@@ -161,6 +161,8 @@ Concrete evidence that the change works. Show a before and after.
 
 Screenshots are S-tier - when the environment is set up for it and the change is visual.
 
+Для GitLab выполняй из рабочей копии проекта `python3 <каталог скила>/gitlab-attachment.py <снимок> --caption "<подпись>"` и вставляй результат в описание MR. Скрипт использует относительный путь `/uploads/…` из Markdown, возвращённого GitLab при загрузке. Поле `full_path` у этого сервера не отрисовывалось в описании MR.
+
 Execution-based evidence is A-tier. Test results, console output. Show the exact test that now fails and passes, using pseudocode.
 
 ### Merge Danger

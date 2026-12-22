@@ -85,8 +85,11 @@ pause() {
 confirm() {
   local reply=""
   printf '  %s? %s [y/N] ' "$YELLOW" "$1"
-  read -r reply || true
-  [[ "$reply" =~ ^[Yy] ]]
+  IFS= read -r reply || return 1
+  # Some terminal frontends wrap pasted input even when Readline is inactive.
+  reply=${reply#$'\e[200~'}
+  reply=${reply%$'\e[201~'}
+  [[ "$reply" =~ ^[[:space:]]*([yY]|[yY][eE][sS])[[:space:]]*$ ]]
 }
 
 # _existing KEY: current value of KEY in ENV_FILE, if any, with write_env's single
