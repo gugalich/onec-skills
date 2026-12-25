@@ -13,7 +13,7 @@
 - [triage](./skills/engineering/triage/SKILL.md) разбирает обращения и определяет, кто и что должен делать дальше.
 - [improve-codebase-architecture](./skills/engineering/improve-codebase-architecture/SKILL.md) находит участки кода, где стоит пересмотреть границы модулей.
 - [setup-matt-pocock-skills](./skills/engineering/setup-matt-pocock-skills/SKILL.md) задаёт правила работы с трекером, метками и документацией проекта.
-- [to-spec](./skills/engineering/to-spec/SKILL.md) собирает согласованные требования в спецификацию.
+- [to-spec](./skills/engineering/to-spec/SKILL.md) собирает согласованные требования в спецификацию и сохраняет её в GitLab.
 - [to-tickets](./skills/engineering/to-tickets/SKILL.md) делит работу на задачи и фиксирует зависимости.
 - [implement](./skills/engineering/implement/SKILL.md) ведёт реализацию по спецификации или задачам.
 - [implement-spec](./skills/engineering/implement-spec/SKILL.md) координирует реализацию всей спецификации с учётом зависимостей между задачами.

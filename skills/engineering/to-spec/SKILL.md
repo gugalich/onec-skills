@@ -1,22 +1,18 @@
 ---
 name: to-spec
-description: "Собирает уже обсуждённые требования в спецификацию и публикует её в трекере проекта. Скил работает по текущему разговору без дополнительного интервью."
+description: "Собирает согласованные требования в спецификацию и сохраняет её в GitLab."
 disable-model-invocation: true
 ---
 
-This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.
+Собери спецификацию из текущего разговора и кода. Опирайся на уже согласованные решения, глоссарий и ADR проекта.
 
-The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
+## Порядок работы
 
-## Process
-
-1. Explore the repo to understand the current state of the codebase, if you haven't already. Use the project's domain glossary vocabulary throughout the spec, and respect any ADRs in the area you're touching.
-
-2. Sketch out the seams at which you're going to test the feature. Existing seams should be preferred to new ones. Use the highest seam possible. If new seams are needed, propose them at the highest point you can. The fewer seams across the codebase, the better - the ideal number is one.
-
-Check with the user that these seams match their expectations.
-
-3. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
+1. Определи GitLab-проект по инструкции проекта или по `origin`. Для карточки КОРЫ открой проектную инструкцию по связи с GitLab. Найди или создай родительский Issue по её правилам. Читай КОРУ. Любую запись в КОРУ выполняй только по прямому поручению пользователя на это действие в КОРЕ.
+2. Выбери точки проверки на уровне штатных команд или внешнего интерфейса. Переиспользуй согласованные сценарии проверки. Отметь открытые вопросы в спецификации.
+3. Напиши спецификацию по шаблону ниже. Используй термины проекта. Отметь проверенное поведение и проверки, которые предстоит выполнить.
+4. Опубликуй спецификацию в GitLab по правилам проекта. Для карточки КОРЫ сохраняй её в Wiki проекта родительского Issue и добавь в Issue ссылку. Для других задач используй место, указанное в инструкции проекта, или его GitLab Wiki. Сверь доступ к материалам и открой опубликованную страницу. Если проект не определён или место хранения недоступно, сохрани спецификацию локально и укажи причину.
+5. Верни ссылку на спецификацию. Ставь `ready-for-agent` на рабочую задачу по правилам triage проекта, если они предусматривают эту метку.
 
 <spec-template>
 

@@ -1,5 +1,5 @@
 interface:
   display_name: "To Spec"
-  short_description: "Собрать спецификацию из текущего разговора"
+  short_description: "Собрать спецификацию и сохранить её в GitLab"
 policy:
   allow_implicit_invocation: false
